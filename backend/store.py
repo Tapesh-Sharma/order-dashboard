@@ -1,9 +1,4 @@
-"""In-memory store (pandas).
 
-Why not sqlite/postgres: the data is small, every dashboard query is a
-group-by over the whole thing anyway, and pandas keeps the code short.
-If the data grew a lot, this is the one file to swap for a real database.
-"""
 import os
 import threading
 

@@ -1,8 +1,4 @@
-"""Makes a bigger (clean) dataset so the charts have something to show.
 
-    python scripts/make_sample_data.py          -> writes ./sample_big/
-    DATA_DIR=sample_big python app.py           -> run the api on it
-"""
 import json
 import os
 import random

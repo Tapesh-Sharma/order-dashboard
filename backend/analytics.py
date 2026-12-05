@@ -1,4 +1,4 @@
-"""All the numbers the dashboard needs. Takes a dataframe + filters, returns plain dicts."""
+
 import pandas as pd
 
 import config

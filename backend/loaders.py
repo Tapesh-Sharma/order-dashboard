@@ -1,10 +1,4 @@
-"""Read raw text of json / xml / csv files into plain python lists.
 
-The sample files that came with the exercise are a bit broken: every line is
-wrapped in quotes and inner quotes are doubled (looks like they were saved
-through excel). So the loaders try the normal way first and fall back to
-un-wrapping the lines.
-"""
 import csv
 import io
 import json

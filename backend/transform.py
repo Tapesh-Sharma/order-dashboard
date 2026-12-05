@@ -1,4 +1,4 @@
-"""Cleaning, flattening and joining. Everything here is pure (no flask, no globals)."""
+
 import pandas as pd
 
 ORDER_COLS = ["order_id", "customer_id", "customer_name", "product_id", "qty", "price", "order_date"]
