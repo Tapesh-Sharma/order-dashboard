@@ -6,7 +6,7 @@ A small full-stack analytics project. It ingests orders (JSON), shipments (XML) 
 - **Frontend:** React (Vite), Context + `useReducer` for state
 - **Storage:** in-memory pandas DataFrames
 
-> **AI assistance:** This project was built with the help of an AI assistant (Claude). I have gone through the code and can explain the design decisions below.
+
 
 ## Features
 
